@@ -1,0 +1,33 @@
+syntax = "proto3";
+
+service SessionService {
+    rpc CreateSession (SessionId) returns (Empty) {}
+    rpc GetContactList (SessionId) returns (ContactList) {}
+    rpc GetGroupList (SessionId) returns (GroupList) {}
+}
+
+message Empty {}
+
+message SessionId {
+    string id = 1;
+}
+
+message ContactList {
+    repeated Contact contacts = 1;
+}
+
+message GroupList {
+    repeated Group groups = 1;
+}
+
+message Contact {
+    string name = 1;
+    string phonenumber = 2;
+    string serialized = 3;
+}
+
+message Group {
+    string name = 1;
+    string groupid = 2;
+    string serialized = 3;
+}

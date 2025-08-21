@@ -1,0 +1,17 @@
+{
+  "name": "waCoreWebEngine",
+  "version": "1.0.0",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "@grpc/grpc-js": "^1.8.22",
+    "@grpc/proto-loader": "^0.7.13",
+    "dotenv": "^8.2.0",
+    "mongoose": "^8.4.1",
+    "qrcode": "^1.5.3",
+    "rhea": "^3.0.2",
+    "whatsapp-web.js": "github:pedroslopez/whatsapp-web.js#webpack-exodus"
+  }
+}

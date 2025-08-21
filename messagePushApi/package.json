@@ -1,0 +1,16 @@
+{
+  "name": "messagePushApi",
+  "version": "1.0.0",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "cors": "^2.8.5",
+    "mysql": "^2.18.1",
+    "rhea": "^3.0.2",
+    "mongoose": "^8.4.1",
+    "dotenv": "^8.2.0"
+  }
+}
